@@ -9,7 +9,7 @@ if "%COMMIT_MESSAGE%"=="" (
 )
 
 echo ================================
-echo 🚀 Auto Git Commit & Push Script
+echo  Auto Git Commit & Push Script
 echo ================================
 
 git add .
@@ -17,5 +17,5 @@ git commit -m "%COMMIT_MESSAGE%"
 git push
 
 echo.
-echo ✅ Done! All changes (frontend + backend) pushed successfully.
+echo  Done! All changes (frontend + backend) pushed successfully.
 pause
